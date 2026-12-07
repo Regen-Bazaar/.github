@@ -5,87 +5,77 @@
 <h1 align="center">Regen Bazaar</h1>
 
 <p align="center">
-  <b>Fund verified real-world impact on-chain, paid in USDG, with provenance anyone can check.</b>
+  <b>Tokenize real-world impact you have already delivered, or buy it from the people who did the work.</b>
 </p>
 
 <p align="center">
   <a href="https://app.regenbazaar.com"><b>Try the beta</b></a> ·
+  <a href="https://app.regenbazaar.com/guide">Guide</a> ·
+  <a href="https://app.regenbazaar.com/methodology">How impact is scored</a> ·
   <a href="https://github.com/Regen-Bazaar/regenbazaar-beta">Source</a> ·
-  <a href="https://github.com/Regen-Bazaar/regenbazaar-beta/blob/main/docs/ARCHITECTURE.md">How it works</a> ·
-  <a href="https://app.regenbazaar.com/roadmap">Roadmap</a> ·
   <a href="https://www.regenbazaar.com">Website</a> ·
   <a href="https://x.com/RegenBazaar">X</a> ·
   <a href="https://t.me/regen_bazaar">Telegram</a>
 </p>
 
 <p align="center">
-  <img src="images/2-marketplace.png" width="820" alt="Regen Bazaar marketplace with tRWI cards">
+  <img src="images/2-marketplace.png" width="820" alt="Marketplace: cards with the work done, proof level, Impact Value and price of one edition">
 </p>
 
-> **Status:** public beta on three testnets, all in the app's network switcher: Arbitrum Sepolia, Robinhood Chain testnet and Celo Sepolia, where Regen Bazaar started. No real funds, no production users yet.
+> **Status, December 2026:** public beta on three test networks. Buyers pay in test tokens, and the impacts and creators you see in the app are samples.
 
 ## What it is
 
-Small NGOs and community groups do measurable good: reforestation, cleanups, animal rescue, education. They rarely have a way to turn that work into something a funder can buy, hold and verify.
+Small groups do measurable work: a river cleanup, coral planting, swimming lessons for children. Once it is done, they rarely have a way to show it in a form others can check, or to earn from it.
 
-Regen Bazaar turns an NGO's impact report into **tRWI** (tokenized real-world impact): fractional ERC-1155 editions backed by an on-chain attestation. Funders pay in **USDG**, and the NGO is paid in the same transaction.
+On Regen Bazaar a creator (an NGO, an informal group or one person) turns finished work into **tRWI**, tokenized real-world impact. A validator checks the proof, and the impact goes on sale in 100 editions. A buyer picks an impact and buys one or more editions, and the creator is paid in that same transaction. A creator who can sell finished work has the means and a reason to do more.
 
 ## How it works
 
-1. **Report.** An NGO describes its impact in plain language. An LLM extracts the actions and numbers; it never scores.
-2. **Score.** A deterministic, versioned formula computes the Impact Value. Weights are v0.1, published at [`/methodology`](https://app.regenbazaar.com/methodology), platform-assessed, not third-party certified.
-3. **Verify.** A human validator approves. Metadata is pinned to IPFS and the claim is attested on-chain with EAS.
-4. **Fund.** A funder buys editions in USDG. The token is lazily minted at purchase from a platform-signed voucher; 97.5% goes straight to the NGO wallet, 2.5% is the platform fee.
-5. **Hold or retire.** Editions show up on the funder's **My impact** page and can be retired to claim the impact permanently.
+1. **Describe.** The creator writes what was done in plain words and adds links or photos. AI lists the actions and quantities it finds, and the creator corrects the list.
+2. **Score.** A published formula turns those quantities into the Impact Value, our own index. It compares works within one area, such as environment or education. Each weight has a public card with its source or a note that it is our assumption: [methodology v0.2](https://app.regenbazaar.com/methodology).
+3. **Verify.** A validator, today someone from our team, checks the evidence and sets a proof level: 1 is a public link that matches the claim, 4 is a measurement by a third party. Work without proof is not listed.
+4. **Buy.** The price follows the Impact Value and the proof level. The creator receives 97.5% and the platform 2.5%; if a partner organisation brought the impact, its share comes out of the creator's part.
+5. **Keep or retire.** Editions appear on the buyer's *My impact* page with levels and badges. A buyer who wants to keep the impact as their own contribution can retire an edition: it is recorded in their name for good and can't be sold again.
 
-| Home | On-chain proof | Submit impact |
+| Home | One impact | Tokenize |
 |---|---|---|
-| ![Home](images/1-home.png) | ![Project page with on-chain proof](images/3-proof.png) | ![Impact submission form](images/4-tokenize.png) |
-
-## Networks and contracts
-
-The same v3 contracts run on three testnets, all source-verified, and the site's network switcher offers all three. Celo Sepolia is where the platform was first built and deployed. Each impact report is listed on one network only, the one chosen when it was submitted, so the same impact is never sold twice.
-
-| Network | Payment | Sale contract | Example purchase |
-|---|---|---|---|
-| Celo Sepolia (11142220) | CELO (native) | [`0x2b4A…98B2`](https://celo-sepolia.blockscout.com/address/0x2b4A3aE4E69771cdf2Fd4e2075A7B3Ab2e0498B2) | [`0xce901fd1…`](https://celo-sepolia.blockscout.com/tx/0xce901fd12fceb8f166ddd585f96b5baa1c91e64864608b1c0d5f869bd79b1273) |
-| Arbitrum Sepolia (421614) | tUSDG, a labelled testnet stand-in, while the Paxos USDG faucet is not dispensing there; Paxos USDG is already allowlisted | [`0x79E4…9030`](https://arbitrum-sepolia.blockscout.com/address/0x79E4bEAF41F415cE3DF55DaDe3F86423e5399030) | see [deployments](https://github.com/Regen-Bazaar/regenbazaar-beta/blob/main/packages/contracts/deployments/arbitrum-sepolia.json) |
-| Robinhood Chain testnet (46630) | Paxos USDG (testnet) | [`0x79E4…9030`](https://explorer.testnet.chain.robinhood.com/address/0x79E4bEAF41F415cE3DF55DaDe3F86423e5399030) | [`0xea4a18d2…`](https://explorer.testnet.chain.robinhood.com/tx/0xea4a18d20c2fc3c4ed2a46ef7681129a99b905118745ff2de9ad95609ca2ba77), 97.5% to the NGO in the same transaction |
-
-All addresses and proof transactions: [`packages/contracts/deployments`](https://github.com/Regen-Bazaar/regenbazaar-beta/tree/main/packages/contracts/deployments).
+| ![Home page with the newest impacts](images/1-home.png) | ![Impact page: 320 coral fragments, map, editions and how the payment is split](images/3-proof.png) | ![First of six steps to tokenize an impact](images/4-tokenize.png) |
 
 ## Try it
 
-- **Without a wallet:** browse the [marketplace](https://app.regenbazaar.com) and open any project to see its attestation and transactions.
-- **For AI agents and developers:** a public machine-readable catalogue at [`/api/impact`](https://app.regenbazaar.com/api/impact).
-- **With a wallet:** switch to either testnet, get test tokens (the in-app guide lists working faucets), press *Fund this impact*, then open *My impact*.
+- **Just look:** open the [marketplace](https://app.regenbazaar.com/marketplace) and any impact in it. Its on-chain record is linked at the bottom of the page.
+- **Buy or tokenize:** sign in with email, Google or your own wallet. The [guide](https://app.regenbazaar.com/guide) shows where to get free test tokens and takes about five minutes.
+- **Read it from code:** the catalogue is public JSON at [`/api/impact`](https://app.regenbazaar.com/api/impact).
+
+If you get stuck, tell us where in [Telegram](https://t.me/regen_bazaar).
+
+## Networks and contracts
+
+An impact is listed on one network, the one its creator chose, so the same work is not sold twice.
+
+| Network | Buyers pay in | Sale contract | Example test purchase |
+|---|---|---|---|
+| Arbitrum Sepolia | USDC (Circle, testnet) | [`0x0Abb…A34C`](https://sepolia.arbiscan.io/address/0x0AbbEa7A36eB4d66A264E5908032fD8835a9A34C) | [2.277 USDC, 97.5% to the creator](https://sepolia.arbiscan.io/tx/0x67720ded1e3ba145fa2aeb3505c322b311ea5a4378bb3637c693163b74390e0d) |
+| Celo Sepolia | USDC (Circle, testnet) | [`0x7F99…0C69`](https://celo-sepolia.blockscout.com/address/0x7F992AAbE7D6EB69363711CdDeaf8895646A0C69) | [0.1918 USDC, 97.5% to the creator](https://celo-sepolia.blockscout.com/tx/0xbbad0bf7cc6b78c06b795f3e2d2a9b46ee5ed3ac58533eed16c463b134035b7e) |
+| Robinhood Chain testnet | USDG (Paxos, testnet) | [`0x7E8b…7FCf`](https://explorer.testnet.chain.robinhood.com/address/0x7E8bE9B2278EF55c3C05316035d0F9BA35757FCf) | [0.8092 USDG: 92.5% to the creator, 5% to a partner, 2.5% to the platform](https://explorer.testnet.chain.robinhood.com/tx/0xea018465f438220f00aff9cd172254556d6bcb110ae6d90e61bf472133d1b338) |
+
+Arbitrum Sepolia and Celo Sepolia have run the newest contracts since 2 December 2026; Robinhood Chain testnet runs the previous version. The full address list is in the [app repository](https://github.com/Regen-Bazaar/regenbazaar-beta#contracts).
 
 ## How we got here
 
-- **Before the platform:** two single-organisation pilots of the model: [Clean Phangan](https://cleanphangan.regenbazaar.com) (community beach cleanups on Koh Phangan, impact NFTs on Optimism) and [EcoThailand Foundation](https://ecothailand.regenbazaar.com) (mangrove restoration, on Celo).
-- **Jan to Feb 2025:** [Litepaper](https://github.com/Regen-Bazaar/Litepaper) and a first [demo MVP](https://github.com/Regen-Bazaar/Demo-Regen-Bazaar).
-- **Spring 2025:** contract prototypes on Stellar (Soroban), Starknet (Cairo) and Move; Gitcoin GG23 (OSS dApps and Apps round).
-- **May to Sep 2025:** Celo Proof of Ship, Season 4: EVM contracts deployed to Celo's Alfajores testnet and a Next.js frontend ([contracts-evm](https://github.com/Regen-Bazaar/contracts-evm), [dapp](https://github.com/Regen-Bazaar/dapp)).
-- **Jun 2026:** rebuilt from scratch as one monorepo on Celo Sepolia (Alfajores had been retired): Impact Value engine, EAS attestations, lazy-mint vouchers, three contract versions ending in the hardened v3, purchases through the app.
-- **Sep 2026:** Arbitrum Open House buildathon: the same v3 contracts on Arbitrum Sepolia and Robinhood Chain testnet, USDG checkout, one site with a network switcher, public beta.
+- **Before the platform:** two pilots, each with one organisation: [Clean Phangan](https://cleanphangan.regenbazaar.com) (beach cleanups, on Optimism) and [EcoThailand Foundation](https://ecothailand.regenbazaar.com) (mangrove restoration, on Celo).
+- **2025:** [litepaper](https://github.com/Regen-Bazaar/Litepaper), [first demo](https://github.com/Regen-Bazaar/Demo-Regen-Bazaar), contract prototypes on Stellar, Starknet and Move, then [EVM contracts](https://github.com/Regen-Bazaar/contracts-evm) and a [web app](https://github.com/Regen-Bazaar/dapp) on Celo's test network during Celo Proof of Ship.
+- **June 2026:** the lessons of those prototypes went into the current version on Celo Sepolia, with the scoring engine and the first purchases through the app.
+- **September and October 2026:** public beta on three test networks, methodology v0.2, proof levels, and a partner share paid in the same transaction.
+- **November and December 2026:** validator accounts, a new design for the whole app, levels and badges, sign-in by email, and new contracts with payment in USDC.
 
-Repositories from 2025 are archived read-only and kept for the record.
+## What we are working on
 
-## Roadmap
-
-Ordered by priority, no dates. Phases 2 and 3 are the ones we would take on with grant funding.
-
-1. **Public beta and feedback** (now): open testing on all three testnets, fix every step where testers get stuck.
-2. **Trust: methodology and verification**: expert-calibrated weights, physical units, required evidence, duplicate and cross-registry checks, revocation.
-3. **Organisations: onboarding without crypto**: email or Telegram sign-in, organisation profiles, teams, payouts for NGOs new to crypto.
-4. **Funders, companies and AI agents**: card and gasless checkout, impact certificates, company portal, documented agent API.
-5. **Validator network and community**: open task pool, public track records, disputes.
-6. **Mainnet**: external audit, multisig with timelock, legal review, launch with pilot partners.
-
-Full roadmap: [app.regenbazaar.com/roadmap](https://app.regenbazaar.com/roadmap)
+Open testing comes first: we fix the steps where testers get stuck. For validators we are finishing the withdrawal of a false claim, and next is an AI summary of the evidence, with the decision left to the validator. The [roadmap](https://app.regenbazaar.com/roadmap) shows the order of everything after that.
 
 ## Repositories
 
-- [**regenbazaar-beta**](https://github.com/Regen-Bazaar/regenbazaar-beta): the app, contracts, Impact Value engine and indexer (active)
+- [**regenbazaar-beta**](https://github.com/Regen-Bazaar/regenbazaar-beta): the app, contracts and scoring engine
 - [**landing**](https://github.com/Regen-Bazaar/landing): [www.regenbazaar.com](https://www.regenbazaar.com)
-- Earlier work (litepaper, demo MVP, Celo contracts, first dApp, Stellar, Cairo and Move prototypes) is archived and kept read-only.
+- The other repositories hold the 2025 work and are kept for the record.
