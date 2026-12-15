@@ -22,20 +22,20 @@
   <img src="images/2-marketplace.png" width="820" alt="Marketplace: cards with the work done, proof level, Impact Value and price of one edition">
 </p>
 
-> **Status, December 2026:** public beta on three test networks. Buyers pay in test tokens, and the impacts and creators you see in the app are samples.
+> **Status, December 2026:** public beta on three test networks. Buyers pay in test tokens, and the impacts and organisations you see in the app are samples.
 
 ## What it is
 
-Small groups do measurable work: a river cleanup, coral planting, swimming lessons for children. Once it is done, they rarely have a way to show it in a form others can check, or to earn from it.
+Foundations, communities and volunteers do measurable work: a river cleanup, coral planting, swimming lessons for children. Once it is done, they rarely have a way to show it in a form others can check, or to earn from it.
 
-On Regen Bazaar a creator (an NGO, an informal group or one person) turns finished work into **tRWI**, tokenized real-world impact. A validator checks the proof, and the impact goes on sale in 100 editions. A buyer picks an impact and buys one or more editions, and the creator is paid in that same transaction. A creator who can sell finished work has the means and a reason to do more.
+On Regen Bazaar an impact creator (a foundation, a community or one person) turns finished work into **tRWI**, tokenized real-world impact. A validator checks the proof, and the impact goes on sale in 100 editions. A buyer picks an impact and buys one or more editions, and the people who did the work are paid in that same transaction. Those who can sell finished work have the means and a reason to do more.
 
 ## How it works
 
-1. **Describe.** The creator writes what was done in plain words and adds links or photos. AI lists the actions and quantities it finds, and the creator corrects the list.
+1. **Describe.** The impact creator writes what was done in plain words and adds links or photos. AI lists the actions and quantities it finds, and the impact creator corrects the list.
 2. **Score.** A published formula turns those quantities into the Impact Value, our own index. It compares works within one area, such as environment or education. Each weight has a public card with its source or a note that it is our assumption: [methodology v0.2](https://app.regenbazaar.com/methodology).
 3. **Verify.** A validator, today someone from our team, checks the evidence and sets a proof level: 1 is a public link that matches the claim, 4 is a measurement by a third party. Work without proof is not listed.
-4. **Buy.** The price follows the Impact Value and the proof level. The creator receives 97.5% and the platform 2.5%; if a partner organisation brought the impact, its share comes out of the creator's part.
+4. **Buy.** The price follows the Impact Value and the proof level. The impact creator receives 97.5% and the platform 2.5%; if a partner organisation brought the impact, its share comes out of the impact creator's part.
 5. **Keep or retire.** Editions appear on the buyer's *My impact* page with levels and badges. A buyer who wants to keep the impact as their own contribution can retire an edition: it is recorded in their name for good and can't be sold again.
 
 | Home | One impact | Tokenize |
@@ -52,13 +52,13 @@ If you get stuck, tell us where in [Telegram](https://t.me/regen_bazaar).
 
 ## Networks and contracts
 
-An impact is listed on one network, the one its creator chose, so the same work is not sold twice.
+An impact is listed on one network, the one its impact creator chose, so the same work is not sold twice.
 
 | Network | Buyers pay in | Sale contract | Example test purchase |
 |---|---|---|---|
-| Arbitrum Sepolia | USDC (Circle, testnet) | [`0x0Abb…A34C`](https://sepolia.arbiscan.io/address/0x0AbbEa7A36eB4d66A264E5908032fD8835a9A34C) | [2.277 USDC, 97.5% to the creator](https://sepolia.arbiscan.io/tx/0x67720ded1e3ba145fa2aeb3505c322b311ea5a4378bb3637c693163b74390e0d) |
-| Celo Sepolia | USDC (Circle, testnet) | [`0x7F99…0C69`](https://celo-sepolia.blockscout.com/address/0x7F992AAbE7D6EB69363711CdDeaf8895646A0C69) | [0.1918 USDC, 97.5% to the creator](https://celo-sepolia.blockscout.com/tx/0xbbad0bf7cc6b78c06b795f3e2d2a9b46ee5ed3ac58533eed16c463b134035b7e) |
-| Robinhood Chain testnet | USDG (Paxos, testnet) | [`0x7E8b…7FCf`](https://explorer.testnet.chain.robinhood.com/address/0x7E8bE9B2278EF55c3C05316035d0F9BA35757FCf) | [0.8092 USDG: 92.5% to the creator, 5% to a partner, 2.5% to the platform](https://explorer.testnet.chain.robinhood.com/tx/0xea018465f438220f00aff9cd172254556d6bcb110ae6d90e61bf472133d1b338) |
+| Arbitrum Sepolia | USDC (Circle, testnet) | [`0x0Abb…A34C`](https://sepolia.arbiscan.io/address/0x0AbbEa7A36eB4d66A264E5908032fD8835a9A34C) | [2.277 USDC, 97.5% to the impact creator](https://sepolia.arbiscan.io/tx/0x67720ded1e3ba145fa2aeb3505c322b311ea5a4378bb3637c693163b74390e0d) |
+| Celo Sepolia | USDC (Circle, testnet) | [`0x7F99…0C69`](https://celo-sepolia.blockscout.com/address/0x7F992AAbE7D6EB69363711CdDeaf8895646A0C69) | [0.1918 USDC, 97.5% to the impact creator](https://celo-sepolia.blockscout.com/tx/0xbbad0bf7cc6b78c06b795f3e2d2a9b46ee5ed3ac58533eed16c463b134035b7e) |
+| Robinhood Chain testnet | USDG (Paxos, testnet) | [`0x7E8b…7FCf`](https://explorer.testnet.chain.robinhood.com/address/0x7E8bE9B2278EF55c3C05316035d0F9BA35757FCf) | [0.8092 USDG: 92.5% to the impact creator, 5% to a partner, 2.5% to the platform](https://explorer.testnet.chain.robinhood.com/tx/0xea018465f438220f00aff9cd172254556d6bcb110ae6d90e61bf472133d1b338) |
 
 Arbitrum Sepolia and Celo Sepolia have run the newest contracts since 2 December 2026; Robinhood Chain testnet runs the previous version. The full address list is in the [app repository](https://github.com/Regen-Bazaar/regenbazaar-beta#contracts).
 
