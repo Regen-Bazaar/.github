@@ -12,7 +12,7 @@
   <a href="https://app.regenbazaar.com"><b>Try the beta</b></a> ·
   <a href="https://app.regenbazaar.com/guide">Guide</a> ·
   <a href="https://app.regenbazaar.com/methodology">How impact is scored</a> ·
-  <a href="https://github.com/Regen-Bazaar/regenbazaar-beta">Source</a> ·
+  <a href="https://github.com/Regen-Bazaar/regenbazaar-core">Open-source core</a> ·
   <a href="https://www.regenbazaar.com">Website</a> ·
   <a href="https://x.com/RegenBazaar">X</a> ·
   <a href="https://t.me/regen_bazaar">Telegram</a>
@@ -60,7 +60,7 @@ An impact is listed on one network, the one its impact creator chose, so the sam
 | Celo Sepolia | USDC (Circle, testnet) | [`0x7F99…0C69`](https://celo-sepolia.blockscout.com/address/0x7F992AAbE7D6EB69363711CdDeaf8895646A0C69) | [0.1918 USDC, 97.5% to the impact creator](https://celo-sepolia.blockscout.com/tx/0xbbad0bf7cc6b78c06b795f3e2d2a9b46ee5ed3ac58533eed16c463b134035b7e) |
 | Robinhood Chain testnet | USDG (Paxos, testnet) | [`0x7E8b…7FCf`](https://explorer.testnet.chain.robinhood.com/address/0x7E8bE9B2278EF55c3C05316035d0F9BA35757FCf) | [0.8092 USDG: 92.5% to the impact creator, 5% to a partner, 2.5% to the platform](https://explorer.testnet.chain.robinhood.com/tx/0xea018465f438220f00aff9cd172254556d6bcb110ae6d90e61bf472133d1b338) |
 
-Arbitrum Sepolia and Celo Sepolia have run the newest contracts since 2 December 2026; Robinhood Chain testnet runs the previous version. The full address list is in the [app repository](https://github.com/Regen-Bazaar/regenbazaar-beta#contracts).
+Arbitrum Sepolia and Celo Sepolia have run the newest contracts since 2 December 2026; Robinhood Chain testnet runs the previous version. The full address list is in the [core repository](https://github.com/Regen-Bazaar/regenbazaar-core#contracts).
 
 ## How we got here
 
@@ -76,6 +76,7 @@ Open testing comes first: we fix the steps where testers get stuck. For validato
 
 ## Repositories
 
-- [**regenbazaar-beta**](https://github.com/Regen-Bazaar/regenbazaar-beta): the app, contracts and scoring engine
-- [**landing**](https://github.com/Regen-Bazaar/landing): [www.regenbazaar.com](https://www.regenbazaar.com)
+- [**regenbazaar-core**](https://github.com/Regen-Bazaar/regenbazaar-core): the open-source core, with the smart contracts, the scoring formula and the methodology
 - The other repositories hold the 2025 work and are kept for the record.
+
+The app and the website are developed in private repositories.
