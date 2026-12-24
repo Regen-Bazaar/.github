@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://app.regenbazaar.com"><img src="images/hero.jpg" width="100%" alt="A workshop where impact makers tokenize and list their work, and a market stall where impact buyers choose it. Test version, no real money."></a>
+  <a href="https://app.regenbazaar.com"><img src="images/hero.jpg" width="100%" alt="A workshop where impact makers tokenize and list their work, and a market stall where impact buyers choose it. On Celo and Arbitrum."></a>
 </p>
 
 <h1 align="center">Regen Bazaar</h1>
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://app.regenbazaar.com"><b>Try the beta</b></a> ·
+  <a href="https://app.regenbazaar.com"><b>Open the app</b></a> ·
   <a href="https://app.regenbazaar.com/guide">Guide</a> ·
   <a href="https://app.regenbazaar.com/methodology">How impact is scored</a> ·
   <a href="https://github.com/Regen-Bazaar/regenbazaar-core">Open-source core</a> ·
@@ -18,7 +18,7 @@
   <a href="https://t.me/regen_bazaar">Telegram</a>
 </p>
 
-> **Status, December 2026:** public beta on three test networks. Buyers pay in test tokens, and the impacts and organisations you see in the app are samples.
+> **Status, December 2026:** the contracts are live on Celo and Arbitrum One. Sales are not open yet, but you can already send finished work for verification.
 
 ## What it is
 
@@ -41,44 +41,44 @@ On Regen Bazaar an impact maker (a foundation, a community or one person) turns 
 ## The app
 
 <p align="center">
-  <a href="https://app.regenbazaar.com/marketplace"><img src="images/2-marketplace.jpg" width="100%" alt="Marketplace: price tags with a picture of the work, the price of one edition, place, quantities and proof level"></a>
+  <a href="https://app.regenbazaar.com/marketplace"><img src="images/2-marketplace.jpg" width="100%" alt="Marketplace stall with sample impacts: price tags with a picture of the work, the price of one edition, place, quantities and proof level"></a>
+  <br><sub>A preview of the marketplace with sample impacts: the names, places, prices and numbers in this picture are examples.</sub>
 </p>
 
-| Home | One impact | Tokenize |
+| Home | Tokenize | How impact is scored |
 |---|---|---|
-| ![Home page: a workshop for impact makers and a stall with the newest impacts](images/1-home.jpg) | ![Impact page: coral planting on Bonaire, the price tag, how the payment is split and 100 editions](images/3-impact.jpg) | ![First of six steps to tokenize an impact](images/4-tokenize.jpg) |
+| ![Home page: a workshop for impact makers and a stall for impact buyers](images/1-home.jpg) | ![First of six steps to tokenize an impact](images/4-tokenize.jpg) | ![Scoring page: from a description to the Impact Value and the price](images/3-scoring.jpg) |
 
 ## Try it
 
-- **Just look:** open the [marketplace](https://app.regenbazaar.com/marketplace) and any impact in it. Its on-chain record is linked at the bottom of the page.
-- **Buy or tokenize:** sign in with email, Google or your own wallet. The [guide](https://app.regenbazaar.com/guide) shows where to get free test tokens and takes about five minutes.
-- **Read it from code:** the catalogue is public JSON at [`/api/impact`](https://app.regenbazaar.com/api/impact).
+- **Just look:** the [marketplace](https://app.regenbazaar.com/marketplace) shows our two pilot collections for now; each is sold on its own site. The first verified impacts will appear next to them.
+- **Tokenize:** sign in with email, Google or your own wallet and [send your finished work](https://app.regenbazaar.com/tokenize) for verification. The [guide](https://app.regenbazaar.com/guide) explains each step.
+- **Read it from code:** the catalogue is public JSON at [`/api/impact`](https://app.regenbazaar.com/api/impact). It fills up as impacts are listed.
 
 If you get stuck, tell us where in [Telegram](https://t.me/regen_bazaar).
 
 ## Networks and contracts
 
-An impact is listed on one network, the one its impact maker chose, so the same work is not sold twice.
+An impact is listed on one network, the one its impact maker chose, so the same work is not sold twice. Sales are not open yet.
 
-| Network | Buyers pay in | Sale contract | Example test purchase |
+| Network | Payment in | Sale contract | Token contract (tRWI) |
 |---|---|---|---|
-| Arbitrum Sepolia | USDC (Circle, testnet) | [`0x0Abb…A34C`](https://sepolia.arbiscan.io/address/0x0AbbEa7A36eB4d66A264E5908032fD8835a9A34C) | [2.277 USDC, 97.5% to the impact maker](https://sepolia.arbiscan.io/tx/0x67720ded1e3ba145fa2aeb3505c322b311ea5a4378bb3637c693163b74390e0d) |
-| Celo Sepolia | USDC (Circle, testnet) | [`0x7F99…0C69`](https://celo-sepolia.blockscout.com/address/0x7F992AAbE7D6EB69363711CdDeaf8895646A0C69) | [0.1918 USDC, 97.5% to the impact maker](https://celo-sepolia.blockscout.com/tx/0xbbad0bf7cc6b78c06b795f3e2d2a9b46ee5ed3ac58533eed16c463b134035b7e) |
-| Robinhood Chain testnet | USDG (Paxos, testnet) | [`0x7E8b…7FCf`](https://explorer.testnet.chain.robinhood.com/address/0x7E8bE9B2278EF55c3C05316035d0F9BA35757FCf) | [0.8092 USDG: 92.5% to the impact maker, 5% to a partner, 2.5% to the platform](https://explorer.testnet.chain.robinhood.com/tx/0xea018465f438220f00aff9cd172254556d6bcb110ae6d90e61bf472133d1b338) |
+| Celo | USDC (Circle) | [`0x6066…9399`](https://repo.sourcify.dev/42220/0x60665E17f9b2C43a18A061dC633b444dbcc89399) | [`0x9d14…46bE`](https://repo.sourcify.dev/42220/0x9d144d2E8A4f5F6290AD6e10A480deEC175A46bE) |
+| Arbitrum One | USDC (Circle) | [`0x6Cf3…4Cf4`](https://repo.sourcify.dev/42161/0x6Cf30Bc0C45FD13749A8cEd5f42212fcb8FE4Cf4) | [`0x12ac…3cfe`](https://repo.sourcify.dev/42161/0x12acca70ccF536B7059f010B1BE26401A6f53cfe) |
 
-Arbitrum Sepolia and Celo Sepolia have run the current contracts since 2 December 2026; Robinhood Chain testnet runs the previous version. The full address list is in the [core repository](https://github.com/Regen-Bazaar/regenbazaar-core#contracts).
+Both sets were deployed on 23 December 2026, and their source is verified on Sourcify. The other contract addresses, and the earlier test networks with example purchases, are in the [core repository](https://github.com/Regen-Bazaar/regenbazaar-core#contracts).
 
 ## How we got here
 
 - **Before the platform:** two pilots, each with one organisation: [Clean Phangan](https://cleanphangan.regenbazaar.com) (beach cleanups, on Optimism) and [EcoThailand Foundation](https://ecothailand.regenbazaar.com) (mangrove restoration, on Celo).
 - **2025:** [litepaper](https://github.com/Regen-Bazaar/Litepaper), [first demo](https://github.com/Regen-Bazaar/Demo-Regen-Bazaar), contract prototypes on Stellar, Starknet and Move, then [EVM contracts](https://github.com/Regen-Bazaar/contracts-evm) and a [web app](https://github.com/Regen-Bazaar/dapp) on Celo's test network during Celo Proof of Ship.
-- **June 2026:** the lessons of those prototypes went into the current version on Celo Sepolia, with the scoring engine and the first purchases through the app.
+- **June 2026:** the lessons of those prototypes went into a new version on Celo Sepolia, a test network, with the scoring engine and the first purchases through the app.
 - **September and October 2026:** public beta on three test networks, methodology v0.2, proof levels, and a partner share paid in the same transaction.
-- **November and December 2026:** validator accounts, levels and badges, sign-in by email, new contracts with payment in USDC, and a new look for the app and the website.
+- **November and December 2026:** validator accounts, levels and badges, sign-in by email, new contracts with payment in USDC, their launch on Celo and Arbitrum One, and a new look for the app and the website.
 
 ## What we are working on
 
-Open testing comes first: we fix the steps where testers get stuck. Validators can already withdraw a false claim, and next for them is an AI summary of the evidence, with the decision left to the validator. The [roadmap](https://app.regenbazaar.com/roadmap) shows the order of everything after that.
+The first real impacts on Celo and Arbitrum One come next, and we keep fixing the steps where people get stuck. Validators can already withdraw a false claim. We plan to give them an AI summary of the evidence; the decision stays with the validator. The [roadmap](https://app.regenbazaar.com/roadmap) shows the order of everything after that.
 
 ## Repositories
 
